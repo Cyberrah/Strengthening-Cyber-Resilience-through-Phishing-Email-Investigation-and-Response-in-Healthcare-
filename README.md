@@ -19,6 +19,17 @@ The scenario illustrates the risk of fraudulent payments and disruption to criti
 
 [Read the analyst handoff](#7-report-and-hand-off) · [View the lookup screenshots](#investigation-screenshots)
 
+## Tier 1 SOC decision record
+
+**Suggested live-case priority:** urgent / high for assessment because the invoice requests USD 18,740 within 24 hours and targets a critical supply process. Follow the organisation's actual severity matrix.
+
+- **Classification:** simulated targeted invoice phishing; confidence high in the lure classification, not in any claim of user compromise.
+- **Disposition:** investigation of the supplied email complete; delivery, clicks, execution, payment and data exposure remain unverified.
+- **Escalation:** if live, notify the SOC lead and Accounts Payable promptly; investigate mail trace and payment status before deciding containment scope.
+- **Evidence:** [IOC register, escalation record and closure criteria](docs/soc-case-record.md).
+
+No live containment or financial loss is claimed.
+
 ## Investigation walkthrough
 
 ### 1. Review the original email
